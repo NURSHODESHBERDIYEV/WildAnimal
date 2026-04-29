@@ -1,0 +1,70 @@
+.text {
+    background-color: lightblue;
+    font-size: 25px;
+    border: 3px solid red;
+    border-radius: 20px;
+}
+
+.box {
+    color: darkred;
+}
+
+.main {
+    color: green;
+    font-size: 25px;
+}
+
+.style {
+    color: green;
+    font-size: 25px;
+    background-color: yellow;
+    border-radius: 5px;
+
+}
+
+.man {
+    color: green;
+    font-size: 25px;
+    background-color: yellow;
+    border-radius: 5px;
+
+}
+
+.fikr {
+    width: 1300px;
+    height: 30px;
+    padding: 10px;
+    border: 2px solid grey;
+    border-radius: 8px;
+
+}
+.men {
+ color: green;
+ font-size: 25px;
+}
+.fan {
+    background-color:lightskyblue;
+    border-color: lightskyblue;
+    height: 35px;
+    width: 150px;
+}
+.mif {
+    color: green;
+    font-size: 25px;
+    background-color: yellow;
+}
+.mid {
+    background-color: black;
+    color: white;
+}
+.red {
+    background-color: red;
+} 
+.med {
+    background-color: green;
+    color: white;
+}
+.kim {
+    background-color: blue;
+    color: white;
+}
